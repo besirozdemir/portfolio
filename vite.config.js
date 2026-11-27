@@ -5,5 +5,5 @@ import react from '@vitejs/plugin-react'
 // Eğer repo adı KULLANICI_ADIN.github.io ise base: '/' yap.
 export default defineConfig({
   plugins: [react()],
-  base: '/portfolio/',
+  base: '/',
 })
